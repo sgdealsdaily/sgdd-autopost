@@ -1,0 +1,48 @@
+name: 2 - Post a category
+on:
+  schedule:                    # times are UTC; Singapore = UTC+8. Keep in sync with sgdd/config.py
+    - cron: "53 3 * * *"       # Food      ~12:00 SGT
+    - cron: "53 7 * * *"       # Shopping  ~16:00 SGT
+    - cron: "53 10 * * *"      # Travel    ~19:00 SGT
+    - cron: "53 11 * * *"      # Fashion   ~20:00 SGT
+  workflow_dispatch:
+    inputs:
+      category: { description: "food / shopping / travel / fashion", required: true }
+      dry_run: { description: "true = don't really post", default: "false" }
+permissions:
+  contents: write
+concurrency: { group: sgdd-repo, cancel-in-progress: false }
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests
+      - name: Publish
+        env:
+          SCHEDULE: ${{ github.event.schedule }}
+          AUTOPOST: ${{ vars.AUTOPOST }}
+          PLATFORMS: ${{ vars.PLATFORMS }}
+          GRAPH_VERSION: ${{ vars.GRAPH_VERSION }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
+          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHANNEL: ${{ secrets.TELEGRAM_CHANNEL }}
+          TELEGRAM_ADMIN_CHAT_ID: ${{ secrets.TELEGRAM_ADMIN_CHAT_ID }}
+        run: |
+          ARGS=""
+          [ -n "${{ inputs.category }}" ] && ARGS="--category ${{ inputs.category }}"
+          [ "${{ inputs.dry_run }}" = "true" ] && ARGS="$ARGS --dry-run"
+          python -m sgdd.post $ARGS
+      - name: Save what was posted (stops double posting on re-runs)
+        if: always()
+        run: |
+          git config user.name "sgdd-bot" && git config user.email "sgdd-bot@users.noreply.github.com"
+          git add posts && git commit -m "Posted $(date -u +%FT%H%M)" || echo "nothing to commit"
+          git pull --rebase && git push

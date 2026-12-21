@@ -1,1 +1,116 @@
-[]
+[
+ {
+  "date": "2026-12-21",
+  "category": "food",
+  "brand": "Suki-Ya",
+  "title": "Suki-Ya Lunch Buffet"
+ },
+ {
+  "date": "2026-12-21",
+  "category": "food",
+  "brand": "Royale",
+  "title": "Royale Buffet (DBS/POSB)"
+ },
+ {
+  "date": "2026-12-21",
+  "category": "food",
+  "brand": "TungLok Group",
+  "title": "TungLok 90-Minute Madness"
+ },
+ {
+  "date": "2026-12-21",
+  "category": "food",
+  "brand": "Sun's Cafe",
+  "title": "Peranakan Buffet (DBS)"
+ },
+ {
+  "date": "2026-12-21",
+  "category": "food",
+  "brand": "Atrium Restaurant",
+  "title": "Halal Intl Buffet"
+ },
+ {
+  "date": "2026-12-21",
+  "category": "shopping",
+  "brand": "COURTS",
+  "title": "10% Off Sitewide Online"
+ },
+ {
+  "date": "2026-12-21",
+  "category": "shopping",
+  "brand": "Zenyum",
+  "title": "40% Off Oral Care Storewide"
+ },
+ {
+  "date": "2026-12-21",
+  "category": "shopping",
+  "brand": "Shopee x DBS/POSB",
+  "title": "$25 Off $250 at Shopee Mall"
+ },
+ {
+  "date": "2026-12-21",
+  "category": "shopping",
+  "brand": "Shopee x DBS/POSB",
+  "title": "$10 Off $60 Styled by Shopee"
+ },
+ {
+  "date": "2026-12-21",
+  "category": "travel",
+  "brand": "Trip.com x DBS/POSB",
+  "title": "Fly Mon-YAYs 50% Off Flights"
+ },
+ {
+  "date": "2026-12-21",
+  "category": "travel",
+  "brand": "Singapore Flyer",
+  "title": "Flyer Year-End Family Bundle"
+ },
+ {
+  "date": "2026-12-21",
+  "category": "travel",
+  "brand": "Singapore Cable Car (Mount Faber Leisure)",
+  "title": "Cable Car Mount Faber Line"
+ },
+ {
+  "date": "2026-12-21",
+  "category": "travel",
+  "brand": "Mandai Wildlife Reserve x POSB",
+  "title": "50% Off Zoo & Mandai Parks"
+ },
+ {
+  "date": "2026-12-21",
+  "category": "travel",
+  "brand": "Resorts World Sentosa / SAFRA",
+  "title": "1-for-1 USS Adult Tickets"
+ },
+ {
+  "date": "2026-12-21",
+  "category": "fashion",
+  "brand": "UNIQLO",
+  "title": "Fleece Crew Neck Tee $9.90"
+ },
+ {
+  "date": "2026-12-21",
+  "category": "fashion",
+  "brand": "UNIQLO",
+  "title": "PUFFTECH Parka $49.90"
+ },
+ {
+  "date": "2026-12-21",
+  "category": "fashion",
+  "brand": "ZALORA",
+  "title": "15% Off Zalora with DBS"
+ },
+ {
+  "date": "2026-12-21",
+  "category": "fashion",
+  "brand": "Neckermann",
+  "title": "Neckermann Shoes From $1"
+ },
+ {
+  "date": "2026-12-21",
+  "category": "fashion",
+  "brand": "ZALORA",
+  "title": "15% Off Zalora with UOB"
+ }
+]

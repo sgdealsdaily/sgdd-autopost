@@ -2,20 +2,304 @@
  "date": "2026-12-21",
  "categories": {
   "food": {
-   "status": "skipped",
-   "reason": "error: BadRequestError: 400 tools.0.web_search_20250305: Country code SG is not supported. (request_id: req_011CiESkH83vML3FuPByjusg, path: /v1/messages, type: invalid_request_error)"
+   "status": "ready",
+   "image": "posts/2026-12-21/SG-Deals-Daily-Food-21Dec.jpg",
+   "deals": [
+    {
+     "id": "food-3",
+     "badge": "1-FOR-1",
+     "title": "Suki-Ya Lunch Buffet",
+     "subline": "Bugis+ · 21-22 & 28-29 Dec · First 100 daily",
+     "caption_line": "Suki-Ya Bugis+: 1-for-1 Regular lunch buffet, 11.30am-3.30pm, walk-ins, first 100 daily, $2.90++ drink required. 21-22 & 28-29 Dec",
+     "brand": "Suki-Ya",
+     "end_date": "2026-12-29",
+     "official_url": "https://www.allsingaporedeals.com/2026/12/suki-ya-1-for-1-buffet-promotion-bugis.html",
+     "source_url": "https://www.allsingaporedeals.com/2026/12/suki-ya-1-for-1-buffet-promotion-bugis.html"
+    },
+    {
+     "id": "food-4",
+     "badge": "1-FOR-1",
+     "title": "Royale Buffet (DBS/POSB)",
+     "subline": "Mercure Bugis · DBS/POSB card · Till 31 Dec",
+     "caption_line": "Royale (Mercure Singapore Bugis): 1-for-1 lunch & dinner buffet and afternoon tea daily with DBS/POSB cards. Blackout dates apply. Till 31 Dec",
+     "brand": "Royale",
+     "end_date": "2026-12-31",
+     "official_url": "https://www.dbs.com.sg/personal/promotion/card-privileges-royale",
+     "source_url": "https://eatbook.sg/food-deals-ending-2026/"
+    },
+    {
+     "id": "food-5",
+     "badge": "30%",
+     "title": "TungLok 90-Minute Madness",
+     "subline": "TungLok · 11am-12.30pm/8.30-10pm · Till 30 Dec",
+     "caption_line": "TungLok Group: 30% off a la carte & set menus at selected outlets, 11am-12.30pm or 8.30-10pm, phone booking required. Till 30 Dec",
+     "brand": "TungLok Group",
+     "end_date": "2026-12-30",
+     "official_url": "https://www.tunglok.com/en/promotions/90-minute-madness",
+     "source_url": "https://eatbook.sg/food-deals-ending-2026/"
+    },
+    {
+     "id": "food-6",
+     "badge": "1-FOR-1",
+     "title": "Peranakan Buffet (DBS)",
+     "subline": "Sun's Cafe · DBS/POSB card · Till 31 Dec",
+     "caption_line": "Sun's Cafe (Hotel Grand Pacific): 1-for-1 Peranakan lunch & dinner buffet with DBS/POSB cards, quote 'DBS/POSB'. Till 31 Dec",
+     "brand": "Sun's Cafe",
+     "end_date": "2026-12-31",
+     "official_url": "https://www.dbs.com.sg/personal/promotion/card-privileges-sunscafe",
+     "source_url": "https://eatbook.sg/food-deals-ending-2026/"
+    },
+    {
+     "id": "food-7",
+     "badge": "1-FOR-1",
+     "title": "Halal Intl Buffet",
+     "subline": "Atrium Restaurant · No card · Till 31 Dec",
+     "caption_line": "Atrium Restaurant (Holiday Inn Atrium): 1-for-1 halal international lunch & dinner buffet for adults, no card needed. Till 31 Dec",
+     "brand": "Atrium Restaurant",
+     "end_date": "2026-12-31",
+     "official_url": "https://singaporeatrium.holidayinn.com/dine/atrium-restaurant",
+     "source_url": "https://eatbook.sg/food-deals-ending-2026/"
+    }
+   ],
+   "backups": [
+    {
+     "id": "food-8",
+     "badge": "50%",
+     "title": "2nd Gelato Cup Half Price",
+     "subline": "YEAH GELATO · w/ Dubai Choc cup · Till 3 Jan",
+     "caption_line": "YEAH GELATO: 50% off a 2nd cup with every Dubai Chocolate Gelato ($9.80), all outlets. Till 3 Jan",
+     "brand": "YEAH GELATO",
+     "end_date": "2027-01-03",
+     "official_url": "https://thesmartlocal.com/read/deals-this-week-singapore/",
+     "source_url": "https://thesmartlocal.com/read/deals-this-week-singapore/"
+    }
+   ],
+   "caption": "🍜 FOOD DEALS TODAY – Mon 21 Dec\n1⃣ Suki-Ya Bugis+: 1-for-1 Regular lunch buffet, 11.30am-3.30pm, walk-ins, first 100 daily, $2.90++ drink required. 21-22 & 28-29 Dec\n2⃣ Royale (Mercure Singapore Bugis): 1-for-1 lunch & dinner buffet and afternoon tea daily with DBS/POSB cards. Blackout dates apply. Till 31 Dec\n3⃣ TungLok Group: 30% off a la carte & set menus at selected outlets, 11am-12.30pm or 8.30-10pm, phone booking required. Till 30 Dec\n4⃣ Sun's Cafe (Hotel Grand Pacific): 1-for-1 Peranakan lunch & dinner buffet with DBS/POSB cards, quote 'DBS/POSB'. Till 31 Dec\n5⃣ Atrium Restaurant (Holiday Inn Atrium): 1-for-1 halal international lunch & dinner buffet for adults, no card needed. Till 31 Dec\nT&Cs apply. Check before you go!\n📌 Save this · Tag your makan kaki 👇\n\n#sgdeals #sgdealsdaily #sgfood #1for1 #sgfoodie #singaporefood #sgbuffet",
+   "telegram_caption": "🍜 FOOD DEALS TODAY – Mon 21 Dec\n1⃣ Suki-Ya Bugis+: 1-for-1 Regular lunch buffet, 11.30am-3.30pm, walk-ins, first 100 daily, $2.90++ drink required. 21-22 & 28-29 Dec\n2⃣ Royale (Mercure Singapore Bugis): 1-for-1 lunch & dinner buffet and afternoon tea daily with DBS/POSB cards. Blackout dates apply. Till 31 Dec\n3⃣ TungLok Group: 30% off a la carte & set menus at selected outlets, 11am-12.30pm or 8.30-10pm, phone booking required. Till 30 Dec\n4⃣ Sun's Cafe (Hotel Grand Pacific): 1-for-1 Peranakan lunch & dinner buffet with DBS/POSB cards, quote 'DBS/POSB'. Till 31 Dec\n5⃣ Atrium Restaurant (Holiday Inn Atrium): 1-for-1 halal international lunch & dinner buffet for adults, no card needed. Till 31 Dec\nT&Cs apply. Check before you go!\n📌 Save this · Tag your makan kaki 👇\n\n#sgdeals #sgdealsdaily #sgfood #1for1 #sgfoodie #singaporefood #sgbuffet",
+   "threads_caption": "🍜 FOOD DEALS TODAY – Mon 21 Dec\n1⃣ Suki-Ya: Suki-Ya Lunch Buffet (till 29 Dec)\n2⃣ Royale: Royale Buffet (DBS/POSB) (till 31 Dec)\n3⃣ TungLok Group: TungLok 90-Minute Madness (till 30 Dec)\n4⃣ Sun's Cafe: Peranakan Buffet (DBS) (till 31 Dec)\n5⃣ Atrium Restaurant: Halal Intl Buffet (till 31 Dec)\nT&Cs apply. Check before you go!\n#sgdeals",
+   "posted": {}
   },
   "shopping": {
-   "status": "skipped",
-   "reason": "error: BadRequestError: 400 tools.0.web_search_20250305: Country code SG is not supported. (request_id: req_011CiESkJBoCqPNxTFKc9NmJ, path: /v1/messages, type: invalid_request_error)"
+   "status": "ready",
+   "image": "posts/2026-12-21/SG-Deals-Daily-Shopping-21Dec.jpg",
+   "deals": [
+    {
+     "id": "electronics-1",
+     "badge": "10%",
+     "title": "10% Off Sitewide Online",
+     "subline": "COURTS · Cap $99, first 500 · Till 27 Dec",
+     "caption_line": "COURTS online: 10% off sitewide, no min spend, capped at $99/order, first 500 redemptions only. Excl. Apple, Dyson, Sony, TVs, aircons & more. Till 27 Dec",
+     "brand": "COURTS",
+     "end_date": "2026-12-27",
+     "official_url": "https://www.courts.com.sg/online-promotion-tnc.html",
+     "source_url": "https://littlebigreddot.com/four-singapore-christmas-week-deals-20-december-2026/"
+    },
+    {
+     "id": "beauty-1",
+     "badge": "40%",
+     "title": "40% Off Oral Care Storewide",
+     "subline": "Zenyum online · Brushes from $23.90 · Till 27 Dec",
+     "caption_line": "Zenyum SG online store: 40% off storewide, no code needed – ZenyumSonic Spark toothbrush $23.90 (U.P. $39.90). Till 27 Dec",
+     "brand": "Zenyum",
+     "end_date": "2026-12-27",
+     "official_url": "https://www.zenyum.com/sg-en",
+     "source_url": "https://littlebigreddot.com/zenyum-christmas-sale-40-off-storewide-singapore-2026/"
+    },
+    {
+     "id": "bank-1",
+     "badge": "-$25",
+     "title": "$25 Off $250 at Shopee Mall",
+     "subline": "DBS/POSB cards & PayLah! · Till 31 Dec",
+     "caption_line": "Shopee Mall x DBS/POSB: $25 off min. $250 with DBS/POSB cards or PayLah!; $45 off $500 on 6/12-mth DBS IPP. 1 voucher per month, limited. Till 31 Dec",
+     "brand": "Shopee x DBS/POSB",
+     "end_date": "2026-12-31",
+     "official_url": "https://www.dbs.com.sg/personal/promotion/card-privileges-ylshopeemall",
+     "source_url": "https://spill.sg/guides/shopee-lazada-deals-singapore"
+    },
+    {
+     "id": "bank-2",
+     "badge": "-$10",
+     "title": "$10 Off $60 Styled by Shopee",
+     "subline": "DBS/POSB cards & PayLah! · Till 31 Dec",
+     "caption_line": "Styled by Shopee x DBS/POSB: $10 off min. $60 (or $6 off $40) with DBS/POSB cards or PayLah!. 1 redemption per cardmember, limited. Till 31 Dec",
+     "brand": "Shopee x DBS/POSB",
+     "end_date": "2026-12-31",
+     "official_url": "https://www.dbs.com.sg/personal/promotion/cards-shopping-perks",
+     "source_url": "https://littlebigreddot.com/dbs-shopee-promo-cards-paylah-ipp-2026/"
+    }
+   ],
+   "backups": [],
+   "caption": "🛍️ SHOPPING DEALS TODAY – Mon 21 Dec\n1⃣ COURTS online: 10% off sitewide, no min spend, capped at $99/order, first 500 redemptions only. Excl. Apple, Dyson, Sony, TVs, aircons & more. Till 27 Dec\n2⃣ Zenyum SG online store: 40% off storewide, no code needed – ZenyumSonic Spark toothbrush $23.90 (U.P. $39.90). Till 27 Dec\n3⃣ Shopee Mall x DBS/POSB: $25 off min. $250 with DBS/POSB cards or PayLah!; $45 off $500 on 6/12-mth DBS IPP. 1 voucher per month, limited. Till 31 Dec\n4⃣ Styled by Shopee x DBS/POSB: $10 off min. $60 (or $6 off $40) with DBS/POSB cards or PayLah!. 1 redemption per cardmember, limited. Till 31 Dec\nT&Cs apply. Check before you buy!\n📌 Save this · Tag a friend who needs this 👇\n\n#sgdeals #sgdealsdaily #sgshopping #shopeesg #lazadasg #sgsales #lobang",
+   "telegram_caption": "🛍️ SHOPPING DEALS TODAY – Mon 21 Dec\n1⃣ COURTS online: 10% off sitewide, no min spend, capped at $99/order, first 500 redemptions only. Excl. Apple, Dyson, Sony, TVs, aircons & more. Till 27 Dec\n2⃣ Zenyum SG online store: 40% off storewide, no code needed – ZenyumSonic Spark toothbrush $23.90 (U.P. $39.90). Till 27 Dec\n3⃣ Shopee Mall x DBS/POSB: $25 off min. $250 with DBS/POSB cards or PayLah!; $45 off $500 on 6/12-mth DBS IPP. 1 voucher per month, limited. Till 31 Dec\n4⃣ Styled by Shopee x DBS/POSB: $10 off min. $60 (or $6 off $40) with DBS/POSB cards or PayLah!. 1 redemption per cardmember, limited. Till 31 Dec\nT&Cs apply. Check before you buy!\n📌 Save this · Tag a friend who needs this 👇\n\n#sgdeals #sgdealsdaily #sgshopping #shopeesg #lazadasg #sgsales #lobang",
+   "threads_caption": "🛍️ SHOPPING DEALS TODAY – Mon 21 Dec\n1⃣ COURTS: 10% Off Sitewide Online (till 27 Dec)\n2⃣ Zenyum: 40% Off Oral Care Storewide (till 27 Dec)\n3⃣ Shopee x DBS/POSB: $25 Off $250 at Shopee Mall (till 31 Dec)\n4⃣ Shopee x DBS/POSB: $10 Off $60 Styled by Shopee (till 31 Dec)\nT&Cs apply. Check before you buy!\n#sgdeals",
+   "posted": {}
   },
   "travel": {
-   "status": "skipped",
-   "reason": "error: BadRequestError: 400 tools.0.web_search_20250305: Country code SG is not supported. (request_id: req_011CiESkJrjJ6Xmj79wec7ss, path: /v1/messages, type: invalid_request_error)"
+   "status": "ready",
+   "image": "posts/2026-12-21/SG-Deals-Daily-Travel-21Dec.jpg",
+   "deals": [
+    {
+     "id": "travel-1",
+     "badge": "50%",
+     "title": "Fly Mon-YAYs 50% Off Flights",
+     "subline": "Trip.com · DBS/POSB · Mon 12pm · Till 28 Dec",
+     "caption_line": "Trip.com x DBS/POSB: 50% off flights (cap S$200) on min. 2 Economy return tickets. Codes drop Mondays 12pm, limited. Till 28 Dec",
+     "brand": "Trip.com x DBS/POSB",
+     "end_date": "2026-12-28",
+     "official_url": "https://www.dbs.com.sg/personal/promotion/card-privileges-yltrip2",
+     "source_url": "https://www.dbs.com.sg/personal/promotion/card-privileges-yltrip2"
+    },
+    {
+     "id": "travel-2",
+     "badge": "$92",
+     "title": "Flyer Year-End Family Bundle",
+     "subline": "Singapore Flyer · SG residents · Till 3 Jan",
+     "caption_line": "Singapore Flyer: 2 adult tickets for $92 + up to 3 FREE child/senior tickets. SG residents only. Till 3 Jan",
+     "brand": "Singapore Flyer",
+     "end_date": "2027-01-03",
+     "official_url": "https://www.singaporeflyer.com/en/celebrate-the-year-end-at-singapore-flyer",
+     "source_url": "https://www.getgo.sg/blog/best-promos-and-deals-singapore-december-2026"
+    },
+    {
+     "id": "travel-3",
+     "badge": "$8.80",
+     "title": "Cable Car Mount Faber Line",
+     "subline": "Singapore Cable Car · Locals only · Till 3 Jan",
+     "caption_line": "Singapore Cable Car Mount Faber Line round trip at $8.80 (U.P. $33 adult / $22 child). Local residents only. Till 3 Jan",
+     "brand": "Singapore Cable Car (Mount Faber Leisure)",
+     "end_date": "2027-01-03",
+     "official_url": "https://mountfaberleisure.com/locals-exclusive/local-promos/",
+     "source_url": "https://www.ourparentingworld.com/8-80-each-for-cable-car-rides-into-sentosa-and-wings-of-time-fireworks-symphony-this-year-end-and-chinese-new-year-season"
+    },
+    {
+     "id": "travel-4",
+     "badge": "50%",
+     "title": "50% Off Zoo & Mandai Parks",
+     "subline": "Mandai · POSB Everyday/PAssion · Till 31 Dec",
+     "caption_line": "Mandai: 50% off Zoo, Night Safari, Bird Paradise & more with POSB Everyday (POSBPED) or PAssion POSB Debit (PADEBIT). Monthly quota, not on PH/PH eves. Till 31 Dec",
+     "brand": "Mandai Wildlife Reserve x POSB",
+     "end_date": "2026-12-31",
+     "official_url": "https://www.posb.com.sg/personal/solutions/mandai-wildlife-reserve",
+     "source_url": "https://www.celebratesg.com/discover/mandai-50-off-posb-everyday-passion-2026"
+    },
+    {
+     "id": "travel-5",
+     "badge": "1-FOR-1",
+     "title": "1-for-1 USS Adult Tickets",
+     "subline": "USS · SAFRA, HomeTeamNS, servicemen · Till 31 Dec",
+     "caption_line": "Universal Studios Singapore: 1-for-1 adult tickets for SAFRA & HomeTeamNS members and SAF/Home Team servicemen. Till 31 Dec",
+     "brand": "Resorts World Sentosa / SAFRA",
+     "end_date": "2026-12-31",
+     "official_url": "https://www.safra.sg/nsman-magazine/fun-activities/Things-to-do/2026/12/17/1-for-1-uss-tickets-resorts-world-sentosa-universal-studios-singapore",
+     "source_url": "https://thesmartlocal.com/read/1-for-1-universal-studios-singapore-tickets/"
+    }
+   ],
+   "backups": [
+    {
+     "id": "travel-6",
+     "badge": "$8.80",
+     "title": "Wings of Time Fireworks",
+     "subline": "Sentosa · Locals · 8.40pm show · Till 3 Jan",
+     "caption_line": "Wings of Time Fireworks Symphony standard seat at $8.80 (U.P. $22), 8.40pm show only. Local residents. Till 3 Jan",
+     "brand": "Wings of Time (Mount Faber Leisure)",
+     "end_date": "2027-01-03",
+     "official_url": "https://mountfaberleisure.com/locals-exclusive/local-promos/",
+     "source_url": "https://danamic.org/2026/12/13/s17-60-for-a-sentosa-night-out-cable-car-and-wings-of-time-deals-are-back-for-locals/"
+    },
+    {
+     "id": "travel-7",
+     "badge": "FREE",
+     "title": "Free Sentosa Ticket w/ Stay",
+     "subline": "Carlton Hotel · Stay & Explore · Book by 15 Mar",
+     "caption_line": "Carlton Hotel Singapore Stay & Explore: free ticket to 1 of 6 Sentosa attractions per guest + Grab Travel Pass. Book by 15 Mar, stay till 23 Mar 2027",
+     "brand": "Carlton Hotel Singapore",
+     "end_date": "2027-03-15",
+     "official_url": "https://www.carltonhotel.sg/offers/stay-explore",
+     "source_url": "https://www.singaporetraveltips.com/"
+    }
+   ],
+   "caption": "✈️ TRAVEL DEALS TODAY – Mon 21 Dec\n1⃣ Trip.com x DBS/POSB: 50% off flights (cap S$200) on min. 2 Economy return tickets. Codes drop Mondays 12pm, limited. Till 28 Dec\n2⃣ Singapore Flyer: 2 adult tickets for $92 + up to 3 FREE child/senior tickets. SG residents only. Till 3 Jan\n3⃣ Singapore Cable Car Mount Faber Line round trip at $8.80 (U.P. $33 adult / $22 child). Local residents only. Till 3 Jan\n4⃣ Mandai: 50% off Zoo, Night Safari, Bird Paradise & more with POSB Everyday (POSBPED) or PAssion POSB Debit (PADEBIT). Monthly quota, not on PH/PH eves. Till 31 Dec\n5⃣ Universal Studios Singapore: 1-for-1 adult tickets for SAFRA & HomeTeamNS members and SAF/Home Team servicemen. Till 31 Dec\nT&Cs apply. Check before you book!\n📌 Save this · Tag your travel kaki 👇\n\n#sgdeals #sgdealsdaily #sgtravel #flightdeals #travelsg #sgholiday",
+   "telegram_caption": "✈️ TRAVEL DEALS TODAY – Mon 21 Dec\n1⃣ Trip.com x DBS/POSB: 50% off flights (cap S$200) on min. 2 Economy return tickets. Codes drop Mondays 12pm, limited. Till 28 Dec\n2⃣ Singapore Flyer: 2 adult tickets for $92 + up to 3 FREE child/senior tickets. SG residents only. Till 3 Jan\n3⃣ Singapore Cable Car Mount Faber Line round trip at $8.80 (U.P. $33 adult / $22 child). Local residents only. Till 3 Jan\n4⃣ Mandai: 50% off Zoo, Night Safari, Bird Paradise & more with POSB Everyday (POSBPED) or PAssion POSB Debit (PADEBIT). Monthly quota, not on PH/PH eves. Till 31 Dec\n5⃣ Universal Studios Singapore: 1-for-1 adult tickets for SAFRA & HomeTeamNS members and SAF/Home Team servicemen. Till 31 Dec\nT&Cs apply. Check before you book!\n📌 Save this · Tag your travel kaki 👇\n\n#sgdeals #sgdealsdaily #sgtravel #flightdeals #travelsg #sgholiday",
+   "threads_caption": "✈️ TRAVEL DEALS TODAY – Mon 21 Dec\n1⃣ Trip.com x DBS/POSB: Fly Mon-YAYs 50% Off Flights (till 28 Dec)\n2⃣ Singapore Flyer: Flyer Year-End Family Bundle (till 3 Jan)\n3⃣ Singapore Cable Car (Mount Faber Leisure): Cable Car Mount Faber Line (till 3 Jan)\n4⃣ Mandai Wildlife Reserve x POSB: 50% Off Zoo & Mandai Parks (till 31 Dec)\n5⃣ Resorts World Sentosa / SAFRA: 1-for-1 USS Adult Tickets (till 31 Dec)\nT&Cs apply. Check before you book!\n#sgdeals",
+   "posted": {}
   },
   "fashion": {
-   "status": "skipped",
-   "reason": "error: BadRequestError: 400 tools.0.web_search_20250305: Country code SG is not supported. (request_id: req_011CiESkKWfxSy7H8ZCcMAAo, path: /v1/messages, type: invalid_request_error)"
+   "status": "ready",
+   "image": "posts/2026-12-21/SG-Deals-Daily-Fashion-21Dec.jpg",
+   "deals": [
+    {
+     "id": "fashion-1",
+     "badge": "$9.90",
+     "title": "Fleece Crew Neck Tee $9.90",
+     "subline": "UNIQLO · Usual $19.90 · Till 24 Dec",
+     "caption_line": "UNIQLO Limited Offer: Soft Knitted Fleece Crew Neck T-Shirt at S$9.90 (usual S$19.90), XS-3XL. Till 24 Dec",
+     "brand": "UNIQLO",
+     "end_date": "2026-12-24",
+     "official_url": "https://www.uniqlo.com/sg/en/feature/limited-offers/men",
+     "source_url": "https://www.uniqlo.com/sg/en/feature/limited-offers/men"
+    },
+    {
+     "id": "fashion-2",
+     "badge": "-$30",
+     "title": "PUFFTECH Parka $49.90",
+     "subline": "UNIQLO · Men's, usual $79.90 · Till 24 Dec",
+     "caption_line": "UNIQLO Limited Offer: Men's PUFFTECH Parka at S$49.90 (usual S$79.90), great for year-end winter trips. Till 24 Dec",
+     "brand": "UNIQLO",
+     "end_date": "2026-12-24",
+     "official_url": "https://www.uniqlo.com/sg/en/feature/limited-offers/men",
+     "source_url": "https://littlebigreddot.com/five-singapore-weekend-deals-from-18-december-uniqlo-s49-90-parka-ikea-decor-from-s3-90-and-38-off-garmin/"
+    },
+    {
+     "id": "fashion-3",
+     "badge": "CODE",
+     "title": "15% Off Zalora with DBS",
+     "subline": "ZALORA · Code DBSZAL26, min $120 · Till 31 Dec",
+     "caption_line": "ZALORA x DBS/POSB: 15% off with min. spend S$120 (capped S$50), code DBSZAL26 (PayLah!: PAYLAHZAL26). Zalora VIP members, limited redemptions. Till 31 Dec",
+     "brand": "ZALORA",
+     "end_date": "2026-12-31",
+     "official_url": "https://www.dbs.com.sg/personal/promotion/cards-zalora",
+     "source_url": "https://www.dbs.com.sg/personal/promotion/cards-zalora"
+    },
+    {
+     "id": "fashion-5",
+     "badge": "$1",
+     "title": "Neckermann Shoes From $1",
+     "subline": "Yishun SAFRA · 11am–9pm daily · Till 27 Dec",
+     "caption_line": "Neckermann & Sanrio Footwear Warehouse Closing Down Sale at Yishun SAFRA: shoes from $1, 11am–9pm daily, while stocks last. Till 27 Dec",
+     "brand": "Neckermann",
+     "end_date": "2026-12-27",
+     "official_url": "https://sg.everydayonsales.com/21-27-december-2026-neckermann-sanrio-footwear-warehouse-closing-down-sale-at-yishun-safra-shoes-from-just-1-11am-to-9pm-daily/",
+     "source_url": "https://sg.everydayonsales.com/21-27-december-2026-neckermann-sanrio-footwear-warehouse-closing-down-sale-at-yishun-safra-shoes-from-just-1-11am-to-9pm-daily/"
+    },
+    {
+     "id": "fashion-6",
+     "badge": "CODE",
+     "title": "15% Off Zalora with UOB",
+     "subline": "ZALORA · Code UOBZAL26, min $150 · Till 31 Dec",
+     "caption_line": "ZALORA x UOB Cards: 15% off with min. spend S$150, code UOBZAL26. T&Cs apply. Till 31 Dec",
+     "brand": "ZALORA",
+     "end_date": "2026-12-31",
+     "official_url": "https://www.uobgroup.com/shopuob/deals.html",
+     "source_url": "https://www.uobgroup.com/shopuob/deals.html"
+    }
+   ],
+   "backups": [
+    {
+     "id": "fashion-7",
+     "badge": "-$50",
+     "title": "Cashmere Sweater $79.90",
+     "subline": "UNIQLO · Usual $129.90 · Till 24 Dec",
+     "caption_line": "UNIQLO Limited Offer: Cashmere Crew Neck Sweater at S$79.90 (usual S$129.90), men's and women's. Till 24 Dec",
+     "brand": "UNIQLO",
+     "end_date": "2026-12-24",
+     "official_url": "https://www.uniqlo.com/sg/en/feature/limited-offers/women/",
+     "source_url": "https://www.uniqlo.com/sg/en/feature/limited-offers/women/"
+    }
+   ],
+   "caption": "👗 FASHION DEALS TODAY – Mon 21 Dec\n1⃣ UNIQLO Limited Offer: Soft Knitted Fleece Crew Neck T-Shirt at S$9.90 (usual S$19.90), XS-3XL. Till 24 Dec\n2⃣ UNIQLO Limited Offer: Men's PUFFTECH Parka at S$49.90 (usual S$79.90), great for year-end winter trips. Till 24 Dec\n3⃣ ZALORA x DBS/POSB: 15% off with min. spend S$120 (capped S$50), code DBSZAL26 (PayLah!: PAYLAHZAL26). Zalora VIP members, limited redemptions. Till 31 Dec\n4⃣ Neckermann & Sanrio Footwear Warehouse Closing Down Sale at Yishun SAFRA: shoes from $1, 11am–9pm daily, while stocks last. Till 27 Dec\n5⃣ ZALORA x UOB Cards: 15% off with min. spend S$150, code UOBZAL26. T&Cs apply. Till 31 Dec\nT&Cs apply. Check before you buy!\n📌 Save this · Which one you getting? 👇\n\n#sgdeals #sgdealsdaily #sgfashion #ootdsg #sgsale #uniqlosg",
+   "telegram_caption": "👗 FASHION DEALS TODAY – Mon 21 Dec\n1⃣ UNIQLO Limited Offer: Soft Knitted Fleece Crew Neck T-Shirt at S$9.90 (usual S$19.90), XS-3XL. Till 24 Dec\n2⃣ UNIQLO Limited Offer: Men's PUFFTECH Parka at S$49.90 (usual S$79.90), great for year-end winter trips. Till 24 Dec\n3⃣ ZALORA x DBS/POSB: 15% off with min. spend S$120 (capped S$50), code DBSZAL26 (PayLah!: PAYLAHZAL26). Zalora VIP members, limited redemptions. Till 31 Dec\n4⃣ Neckermann & Sanrio Footwear Warehouse Closing Down Sale at Yishun SAFRA: shoes from $1, 11am–9pm daily, while stocks last. Till 27 Dec\n5⃣ ZALORA x UOB Cards: 15% off with min. spend S$150, code UOBZAL26. T&Cs apply. Till 31 Dec\nT&Cs apply. Check before you buy!\n📌 Save this · Which one you getting? 👇\n\n#sgdeals #sgdealsdaily #sgfashion #ootdsg #sgsale #uniqlosg",
+   "threads_caption": "👗 FASHION DEALS TODAY – Mon 21 Dec\n1⃣ UNIQLO: Fleece Crew Neck Tee $9.90 (till 24 Dec)\n2⃣ UNIQLO: PUFFTECH Parka $49.90 (till 24 Dec)\n3⃣ ZALORA: 15% Off Zalora with DBS (till 31 Dec)\n4⃣ Neckermann: Neckermann Shoes From $1 (till 27 Dec)\n5⃣ ZALORA: 15% Off Zalora with UOB (till 31 Dec)\nT&Cs apply. Check before you buy!\n#sgdeals",
+   "posted": {}
   }
  }
 }

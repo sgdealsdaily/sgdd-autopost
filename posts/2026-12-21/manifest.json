@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-21",
+ "categories": {
+  "food": {
+   "status": "skipped",
+   "reason": "error: BadRequestError: 400 tools.0.web_search_20250305: Country code SG is not supported. (request_id: req_011CiESkH83vML3FuPByjusg, path: /v1/messages, type: invalid_request_error)"
+  },
+  "shopping": {
+   "status": "skipped",
+   "reason": "error: BadRequestError: 400 tools.0.web_search_20250305: Country code SG is not supported. (request_id: req_011CiESkJBoCqPNxTFKc9NmJ, path: /v1/messages, type: invalid_request_error)"
+  },
+  "travel": {
+   "status": "skipped",
+   "reason": "error: BadRequestError: 400 tools.0.web_search_20250305: Country code SG is not supported. (request_id: req_011CiESkJrjJ6Xmj79wec7ss, path: /v1/messages, type: invalid_request_error)"
+  },
+  "fashion": {
+   "status": "skipped",
+   "reason": "error: BadRequestError: 400 tools.0.web_search_20250305: Country code SG is not supported. (request_id: req_011CiESkKWfxSy7H8ZCcMAAo, path: /v1/messages, type: invalid_request_error)"
+  }
+ }
+}

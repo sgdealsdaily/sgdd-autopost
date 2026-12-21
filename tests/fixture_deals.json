@@ -1,0 +1,199 @@
+{
+ "food": {
+  "deals": [
+   {
+    "id": "food-1",
+    "badge": "1-FOR-1",
+    "title": "Hirata Rosu Katsu Set",
+    "subline": "Shin Katsu · Mondays · Till 28 Dec",
+    "caption_line": "Shin Katsu (Tanjong Pagar): 1-for-1 Hirata Rosu Katsu Set, Mondays only. Till 28 Dec",
+    "brand": "Shin Katsu",
+    "end_date": "2026-12-28",
+    "official_url": "https://eatbook.sg/food-deals-ending-2026/",
+    "source_url": "https://eatbook.sg/food-deals-ending-2026/"
+   },
+   {
+    "id": "food-2",
+    "badge": "1-FOR-1",
+    "title": "SUKI-YA Lunch Buffet",
+    "subline": "Bugis+ · 21-22 & 28-29 Dec · first 100",
+    "caption_line": "SUKI-YA Bugis+: 1-for-1 Regular Buffet, 11.30am-3.30pm, first 100 daily. 21-22 & 28-29 Dec",
+    "brand": "SUKI-YA",
+    "end_date": "2026-12-29",
+    "official_url": "https://sg.everydayonsales.com/",
+    "source_url": "https://sg.everydayonsales.com/"
+   },
+   {
+    "id": "food-3",
+    "badge": "1-FOR-1",
+    "title": "Hotel Buffet & High Tea",
+    "subline": "Royale, Mercure Bugis · DBS/POSB · Till 31 Dec",
+    "caption_line": "Royale, Mercure Bugis: 1-for-1 buffets & afternoon tea with DBS/POSB. Till 31 Dec",
+    "brand": "Royale",
+    "end_date": "2026-12-31",
+    "official_url": "https://littlebigreddot.com/dbs-1-for-1-buffets-singapore/",
+    "source_url": "https://littlebigreddot.com/dbs-1-for-1-buffets-singapore/"
+   },
+   {
+    "id": "food-4",
+    "badge": "50%",
+    "title": "Old Expired Deal",
+    "subline": "Test · Till 1 Dec",
+    "caption_line": "x",
+    "brand": "Test",
+    "end_date": "2026-12-01",
+    "official_url": "https://x",
+    "source_url": "https://x"
+   },
+   {
+    "id": "food-5",
+    "badge": "$1",
+    "title": "Teapot Soup",
+    "subline": "The Soup Expert · min $29.90 · Till 31 Dec",
+    "caption_line": "The Soup Expert (Suntec): $1 soup with every $29.90 spent. Till 31 Dec",
+    "brand": "The Soup Expert",
+    "end_date": "2026-12-31",
+    "official_url": "https://www.misslobang.com/",
+    "source_url": "https://www.misslobang.com/"
+   }
+  ],
+  "backups": [
+   {
+    "id": "food-6",
+    "badge": "1-FOR-1",
+    "title": "Lunch & Dinner Buffets",
+    "subline": "Commune, Metropolitan YMCA · Till 31 Dec",
+    "caption_line": "Commune by Metropolitan YMCA: 1-for-1 lunch & dinner buffets. Till 31 Dec",
+    "brand": "Commune",
+    "end_date": "2026-12-31",
+    "official_url": "https://thesmartlocal.com/",
+    "source_url": "https://thesmartlocal.com/"
+   }
+  ]
+ },
+ "travel": {
+  "deals": [
+   {
+    "id": "travel-1",
+    "badge": "$188",
+    "title": "SIA Return Economy",
+    "subline": "Singapore Airlines · fly Jan-May · Book by 24 Dec",
+    "caption_line": "Singapore Airlines: return Economy from $188. Book by 24 Dec",
+    "brand": "Singapore Airlines",
+    "end_date": "2026-12-24",
+    "official_url": "https://www.singaporeair.com/",
+    "source_url": "https://www.singaporeair.com/"
+   },
+   {
+    "id": "travel-2",
+    "badge": "$15",
+    "title": "Unlimited Flower Dome",
+    "subline": "Gardens by the Bay · SG residents · Buy by 1 Feb",
+    "caption_line": "Gardens by the Bay: $15 unlimited Flower Dome pass. Buy by 1 Feb",
+    "brand": "Gardens by the Bay",
+    "end_date": "2027-02-01",
+    "official_url": "https://www.gardensbythebay.com.sg/",
+    "source_url": "https://www.gardensbythebay.com.sg/"
+   }
+  ],
+  "backups": []
+ },
+ "shopping": {
+  "deals": [
+   {
+    "id": "shopping-1",
+    "badge": "-$25",
+    "title": "Shopee Mall Voucher",
+    "subline": "DBS/POSB · min $250 · Till 31 Dec",
+    "caption_line": "Shopee Mall: $25 off min $250 with DBS/POSB. Till 31 Dec",
+    "brand": "Shopee",
+    "end_date": "2026-12-31",
+    "official_url": "https://www.dbs.com.sg/",
+    "source_url": "https://www.dbs.com.sg/"
+   },
+   {
+    "id": "shopping-2",
+    "badge": "$3.90",
+    "title": "IKEA Gold Tree Star",
+    "subline": "VINTERFINT · was $7.90 · Till 3 Jan",
+    "caption_line": "IKEA: VINTERFINT tree-top star $3.90. Till 3 Jan",
+    "brand": "IKEA",
+    "end_date": "2027-01-03",
+    "official_url": "https://www.ikea.com/sg/",
+    "source_url": "https://www.ikea.com/sg/"
+   },
+   {
+    "id": "shopping-3",
+    "badge": "20%",
+    "title": "LEGO Holiday Gift Sets And Much Much More",
+    "subline": "Bricks World · Till 31 Dec",
+    "caption_line": "too long title",
+    "brand": "Bricks World",
+    "end_date": "2026-12-31",
+    "official_url": "https://x",
+    "source_url": "https://x"
+   },
+   {
+    "id": "shopping-4",
+    "badge": "-$8",
+    "title": "foodpanda Delivery",
+    "subline": "DBS/POSB · DBS8OFF80 · min $80 · Till 31 Dec",
+    "caption_line": "foodpanda: $8 off min $80 with DBS/POSB, code DBS8OFF80. Till 31 Dec",
+    "brand": "foodpanda",
+    "end_date": "2026-12-31",
+    "official_url": "https://www.dbs.com.sg/",
+    "source_url": "https://www.dbs.com.sg/"
+   }
+  ],
+  "backups": []
+ },
+ "fashion": {
+  "deals": [
+   {
+    "id": "fashion-1",
+    "badge": "$49.90",
+    "title": "PUFFTECH Parka (Men)",
+    "subline": "Uniqlo · was $79.90 · Till 24 Dec",
+    "caption_line": "Uniqlo: Men's PUFFTECH Parka $49.90 (was $79.90). Till 24 Dec",
+    "brand": "Uniqlo",
+    "end_date": "2026-12-24",
+    "official_url": "https://www.uniqlo.com/sg/",
+    "source_url": "https://www.uniqlo.com/sg/"
+   },
+   {
+    "id": "fashion-2",
+    "badge": "50%",
+    "title": "H&M End of Season Sale",
+    "subline": "Up to 50% off · online & stores · Till 10 Jan",
+    "caption_line": "H&M End of Season Sale: up to 50% off. Till 10 Jan",
+    "brand": "H&M",
+    "end_date": "2027-01-10",
+    "official_url": "https://www2.hm.com/en_sg/",
+    "source_url": "https://www2.hm.com/en_sg/"
+   },
+   {
+    "id": "fashion-3",
+    "badge": "50%",
+    "title": "Charles & Keith Sale",
+    "subline": "Up to 50% off bags & shoes · Till 3 Jan",
+    "caption_line": "Charles & Keith: up to 50% off selected items. Till 3 Jan",
+    "brand": "Charles & Keith",
+    "end_date": "2027-01-03",
+    "official_url": "https://www.charleskeith.com/sg/",
+    "source_url": "https://www.charleskeith.com/sg/"
+   },
+   {
+    "id": "fashion-4",
+    "badge": "15%",
+    "title": "ZALORA Sitewide",
+    "subline": "DBS/POSB · DBSZAL26 · min $120 · Till 31 Dec",
+    "caption_line": "ZALORA: 15% off min $120 with DBS/POSB, code DBSZAL26. Till 31 Dec",
+    "brand": "ZALORA",
+    "end_date": "2026-12-31",
+    "official_url": "https://www.dbs.com.sg/",
+    "source_url": "https://www.dbs.com.sg/"
+   }
+  ],
+  "backups": []
+ }
+}
